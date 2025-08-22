@@ -68,3 +68,21 @@ Identifying the design properties from a Figma mockup ensures your final app mat
 | **DevOps Engineer**  | Handles deployment, CI/CD pipelines, and server infrastructure                  |
 | **Product Owner**    | Defines features, sets priorities, and represents the user/stakeholders         |
 | **Scrum Master**     | Leads Agile processes, removes blockers, and organizes team meetings            |
+---
+
+## UI Component Patterns
+
+### Planned Components
+
+#### 1. Navbar
+- Includes logo, search bar, user navigation
+- Responsive menu for mobile and desktop
+
+#### 2. Property Card
+- Displays property image, price, location, rating, and favorite button
+- Designed for use in property listing grids
+
+#### 3. Footer
+- Contains site links, company information, social media icons, and copyright
+
+> All components will be reusable and consistent across the app.
