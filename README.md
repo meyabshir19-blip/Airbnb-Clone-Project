@@ -54,3 +54,17 @@ A well-designed booking system reduces friction in the user journey, increases c
 
 ### Why This Matters
 Identifying the design properties from a Figma mockup ensures your final app matches the visual and user experience goals. It keeps the interface consistent and user-friendly across all devices.
+---
+
+## Project Roles and Responsibilities
+
+| Role                | Responsibilities                                                                 |
+|---------------------|----------------------------------------------------------------------------------|
+| **Project Manager** | Oversees the project timeline, manages deliverables, and ensures coordination    |
+| **Frontend Developer** | Builds UI components using React, ensures responsiveness, and connects frontend with backend |
+| **Backend Developer** | Creates REST APIs, manages the database, and implements business logic         |
+| **Designer**         | Designs mockups in Figma, ensures visual consistency, and improves UX           |
+| **QA/Testers**       | Tests the application, writes test cases, and reports bugs                      |
+| **DevOps Engineer**  | Handles deployment, CI/CD pipelines, and server infrastructure                  |
+| **Product Owner**    | Defines features, sets priorities, and represents the user/stakeholders         |
+| **Scrum Master**     | Leads Agile processes, removes blockers, and organizes team meetings            |
