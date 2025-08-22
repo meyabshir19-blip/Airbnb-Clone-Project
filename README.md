@@ -33,3 +33,24 @@ This project is a full-stack clone of the popular accommodation platform Airbnb.
 
 ### Importance of User-Friendly Design
 A well-designed booking system reduces friction in the user journey, increases conversions, and improves user satisfaction. Clear navigation, fast performance, and mobile-first design are crucial.
+---
+
+### Color Styles
+- **Primary**: `#FF5A5F`
+- **Secondary**: `#008489`
+- **Background**: `#FFFFFF`
+- **Text**: `#222222`
+- **Secondary Text**: `#717171`
+
+### Typography
+- **Primary Font**: Circular
+- **Font Weights**: 
+  - Book (400)
+  - Medium (500)
+  - Bold (700)
+- **Font Sizes**:
+  - Body Text: 14px–16px
+  - Headings: 24px–32px
+
+### Why This Matters
+Identifying the design properties from a Figma mockup ensures your final app matches the visual and user experience goals. It keeps the interface consistent and user-friendly across all devices.
